@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-white text-charcoal-900 font-sans antialiased;
+  }
+  ::selection {
+    @apply bg-navy-900 text-white;
+  }
+}
+
+@layer utilities {
+  .reveal {
+    opacity: 0;
+  }
+  .reveal.is-visible {
+    animation: fade-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #f6f6f5;
+}
+::-webkit-scrollbar-thumb {
+  background: #2a2a26;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #1c1c19;
+}
